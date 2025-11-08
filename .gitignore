@@ -1,0 +1,11 @@
+# Ignore sensitive files
+.streamlit/secrets.toml
+scripts/client_secret.json
+__pycache__/
+*.pyc
+.env
+
+# Ignore VSCode and system files
+.vscode/
+.DS_Store
+Thumbs.db
